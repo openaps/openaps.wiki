@@ -8,6 +8,7 @@ On rapserrypi, and ubuntu or apt based linux distros:
 sudo apt-get -y install python python-setuptools git curl
 ```
 
+## Needed libraries/tools
 Then you can quickly install [decocare], [dexcom_reader], and [openaps] doing something like this:
 
 ```bash
