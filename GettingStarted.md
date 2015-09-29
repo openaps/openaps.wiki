@@ -3,7 +3,7 @@
 
 ### System/OS
 
-On rapserrypi, and ubuntu or apt based linux distros:
+On raspberrypi, and ubuntu or apt based linux distros:
 ```bash
 sudo apt-get -y install python python-setuptools git curl
 ```
